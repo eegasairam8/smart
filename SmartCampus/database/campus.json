@@ -1,0 +1,245 @@
+{
+  "students": [
+    {
+      "student_id": "SC001",
+      "name": "Jane Doe",
+      "email": "jane.doe@example.com",
+      "department": "Computer Science",
+      "attendance_rate": 99.5
+    },
+    {
+      "student_id": "SC002",
+      "name": "John Smith",
+      "email": "john.smith@example.com",
+      "department": "Electrical Engineering",
+      "attendance_rate": 88.0
+    },
+    {
+      "student_id": "SC003",
+      "name": "Alice Johnson",
+      "email": "alice.j@example.com",
+      "department": "Mechanical Engineering",
+      "attendance_rate": 92.1
+    },
+    {
+      "student_id": "SC004",
+      "name": "Bob Williams",
+      "email": "bob.w@example.com",
+      "department": "Business Administration",
+      "attendance_rate": 85.4
+    },
+    {
+      "student_id": "SC005",
+      "name": "Emily Brown",
+      "email": "emily.b@example.com",
+      "department": "Computer Science",
+      "attendance_rate": 97.2
+    },
+    {
+      "student_id": "SC006",
+      "name": "Michael Davis",
+      "email": "michael.d@example.com",
+      "department": "Data Science",
+      "attendance_rate": 91.0
+    }
+  ],
+  "attendance_trends": [
+    {
+      "date": "2026-07-07",
+      "rate": 91.2
+    },
+    {
+      "date": "2026-07-08",
+      "rate": 92.5
+    },
+    {
+      "date": "2026-07-09",
+      "rate": 89.8
+    },
+    {
+      "date": "2026-07-10",
+      "rate": 93.1
+    },
+    {
+      "date": "2026-07-11",
+      "rate": 94.0
+    },
+    {
+      "date": "2026-07-12",
+      "rate": 92.7
+    },
+    {
+      "date": "2026-07-13",
+      "rate": 92.2
+    }
+  ],
+  "department_attendance": [
+    {
+      "department": "Business Administration",
+      "rate": 85.4
+    },
+    {
+      "department": "Computer Science",
+      "rate": 98.3
+    },
+    {
+      "department": "Data Science",
+      "rate": 91.0
+    },
+    {
+      "department": "Electrical Engineering",
+      "rate": 88.0
+    },
+    {
+      "department": "Mechanical Engineering",
+      "rate": 92.1
+    }
+  ],
+  "courses": [
+    {
+      "code": "CS-101",
+      "name": "Introduction to Computer Science",
+      "department": "Computer Science",
+      "instructor": "Dr. Sarah Connor",
+      "credits": 4,
+      "enrolled": 120
+    },
+    {
+      "code": "DS-302",
+      "name": "Applied Machine Learning",
+      "department": "Data Science",
+      "instructor": "Prof. Alan Turing",
+      "credits": 3,
+      "enrolled": 75
+    },
+    {
+      "code": "EE-201",
+      "name": "Circuit Theory & Analysis",
+      "department": "Electrical Engineering",
+      "instructor": "Dr. Nikola Tesla",
+      "credits": 4,
+      "enrolled": 55
+    },
+    {
+      "code": "BUS-110",
+      "name": "Principles of Management",
+      "department": "Business Administration",
+      "instructor": "Prof. Peter Drucker",
+      "credits": 3,
+      "enrolled": 90
+    },
+    {
+      "code": "ME-220",
+      "name": "Thermodynamics",
+      "department": "Mechanical Engineering",
+      "instructor": "Dr. James Watt",
+      "credits": 3,
+      "enrolled": 45
+    }
+  ],
+  "timetable": [
+    {
+      "day": "Monday",
+      "time": "09:00 - 10:30",
+      "course": "CS-101",
+      "room": "Room 401 (Lab)"
+    },
+    {
+      "day": "Monday",
+      "time": "11:00 - 12:30",
+      "course": "EE-201",
+      "room": "Room 202"
+    },
+    {
+      "day": "Tuesday",
+      "time": "09:00 - 10:30",
+      "course": "DS-302",
+      "room": "Seminar Hall A"
+    },
+    {
+      "day": "Tuesday",
+      "time": "14:00 - 15:30",
+      "course": "BUS-110",
+      "room": "Auditorium"
+    },
+    {
+      "day": "Wednesday",
+      "time": "09:00 - 10:30",
+      "course": "CS-101",
+      "room": "Room 401 (Lab)"
+    },
+    {
+      "day": "Wednesday",
+      "time": "11:00 - 12:30",
+      "course": "EE-201",
+      "room": "Room 202"
+    },
+    {
+      "day": "Thursday",
+      "time": "09:00 - 10:30",
+      "course": "DS-302",
+      "room": "Seminar Hall A"
+    },
+    {
+      "day": "Thursday",
+      "time": "14:00 - 15:30",
+      "course": "ME-220",
+      "room": "Room 305"
+    },
+    {
+      "day": "Friday",
+      "time": "11:00 - 12:30",
+      "course": "ME-220",
+      "room": "Room 305"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Fall Semester Registration Open",
+      "content": "Course registration for the upcoming Fall Semester is now officially open. Please register before the deadline.",
+      "category": "Academic",
+      "time": "2 hours ago",
+      "sender": "Registrar Office"
+    },
+    {
+      "id": 2,
+      "title": "Annual Hackathon 'CampusHack 2026'",
+      "content": "Join the 48-hour challenge and build innovative campus solutions. Prizes worth $5000 up for grabs!",
+      "category": "Event",
+      "time": "1 day ago",
+      "sender": "Computer Science Club"
+    },
+    {
+      "id": 3,
+      "title": "Campus Wi-Fi Maintenance Schedule",
+      "content": "The campus central network will undergo scheduled maintenance this Sunday from 02:00 AM to 06:00 AM.",
+      "category": "System",
+      "time": "2 days ago",
+      "sender": "IT Helpdesk"
+    }
+  ],
+  "events": [
+    {
+      "title": "Guest Lecture: Future of Quantum Computing",
+      "date": "July 20, 2026",
+      "time": "14:00 - 16:00",
+      "location": "Main Auditorium",
+      "description": "Hosted by Dr. Linda Vance from IBM Research."
+    },
+    {
+      "title": "SmartCampus Sports Meet 2026",
+      "date": "July 25, 2026",
+      "time": "08:00 - 18:00",
+      "location": "Campus Sports Complex",
+      "description": "Annual track and field championships."
+    },
+    {
+      "title": "Midterm Exam Preparation Seminar",
+      "date": "August 02, 2026",
+      "time": "10:00 - 12:00",
+      "location": "Library Study Room 3",
+      "description": "Peer tutoring and stress management session."
+    }
+  ]
+}

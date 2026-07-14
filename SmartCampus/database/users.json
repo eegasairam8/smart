@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "student_id": "SC001",
+      "department": "Computer Science",
+      "password": "$2b$12$V.K58d6q2l3.4m8hZ34yNe6HkC.uFhY5Xw1/8mJUpfT.B/X1i5PqW"
+    },
+    {
+      "name": "sai ram",
+      "email": "sairam@example.com",
+      "student_id": "23x31a6632",
+      "department": "Computer Science",
+      "password": "$2b$12$f6wH8sMVXJKI81YXh0664OJ3p/2Od9g1EH6T9DOBy19LxTOgC2mUO",
+      "id": 2
+    }
+  ]
+}
